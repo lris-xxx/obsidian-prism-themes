@@ -188,23 +188,23 @@ html:root[data-ag-cs-style][data-ag-cs-style][data-ag-cs-theme="dark"]
 html:root[data-ag-cs-style][data-ag-cs-style][data-ag-cs-theme="light"]
   :is([data-testid="planner-response-text"], [data-testid="agent-response"], [data-testid="artifact-view"])
   :not(pre) > code {
-  background: rgba(37, 99, 235, 0.025) !important;
+  background: transparent !important;
   border: 0 !important;
   box-shadow: none !important;
-  border-radius: 3px !important;
-  padding: 0 3px !important;
+  border-radius: 0 !important;
+  padding: 0 1px !important;
   font-size: 0.89em !important;
   font-weight: inherit !important;
-  color: #2B4C7E !important;
+  color: #334E7B !important;
 }
 html:root[data-ag-cs-style][data-ag-cs-style][data-ag-cs-theme="dark"]
   :is([data-testid="planner-response-text"], [data-testid="agent-response"], [data-testid="artifact-view"])
   :not(pre) > code {
-  background: rgba(102, 157, 246, 0.06) !important;
+  background: transparent !important;
   border: 0 !important;
   box-shadow: none !important;
-  border-radius: 3px !important;
-  padding: 0 3px !important;
+  border-radius: 0 !important;
+  padding: 0 1px !important;
   font-size: 0.89em !important;
   font-weight: inherit !important;
   color: #93B8F0 !important;
