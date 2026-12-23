@@ -195,7 +195,7 @@ html:root[data-ag-cs-style][data-ag-cs-style][data-ag-cs-theme="light"]
   padding: 0 1px !important;
   font-size: 0.89em !important;
   font-weight: inherit !important;
-  color: #334E7B !important;
+  color: #3B6EB0 !important;
 }
 html:root[data-ag-cs-style][data-ag-cs-style][data-ag-cs-theme="dark"]
   :is([data-testid="planner-response-text"], [data-testid="agent-response"], [data-testid="artifact-view"])
@@ -207,7 +207,7 @@ html:root[data-ag-cs-style][data-ag-cs-style][data-ag-cs-theme="dark"]
   padding: 0 1px !important;
   font-size: 0.89em !important;
   font-weight: inherit !important;
-  color: #93B8F0 !important;
+  color: #7FB0EE !important;
 }
 
 /* 引用块 */
