@@ -1,0 +1,12 @@
+# OS / Editor
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/
+
+# Local backups / temp
+backups/
+*.bak
+*.tmp
+*.log
